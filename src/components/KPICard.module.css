@@ -1,0 +1,52 @@
+.card {
+  position: relative;
+  background: linear-gradient(135deg, #0f1117 60%, #141824);
+  border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
+  border-radius: 14px;
+  padding: 22px 24px;
+  overflow: hidden;
+  flex: 1;
+  min-width: 160px;
+}
+
+.glow {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  pointer-events: none;
+}
+
+.label {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.value {
+  color: #f1f5f9;
+  font-size: 28px;
+  font-weight: 800;
+  font-family: 'DM Mono', monospace;
+  margin-bottom: 4px;
+  letter-spacing: -0.02em;
+}
+
+.sub {
+  color: #475569;
+  font-size: 12px;
+}
+
+.change {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  font-size: 11px;
+  font-weight: 700;
+}
